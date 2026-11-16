@@ -3,15 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Selfcare Scan turns consistent photo check-ins into cosmetic skin reports, progress tracking, personalized routines, and AI coaching.">
-  <meta name="theme-color" content="#06271c">
-  <meta property="og:title" content="Selfcare Scan: Skin Tracker">
-  <meta property="og:description" content="Understand cosmetic skin changes, build a routine, and track progress over time.">
+  <meta name="description" content="Selfcare Scan is an ingredient scanner for cosmetics and a skin tracker: check products for your skin type, follow a routine, and track your skin's progress.">
+  <meta name="theme-color" content="#ffe3ef">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Inter-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+  <meta property="og:title" content="Selfcare Scan">
+  <meta property="og:description" content="Check whether a product suits your skin, follow a routine based on your skin profile, and track your skin's progress.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://pavlopro7.github.io/selfcareai-privacy/app.html">
+  <meta property="og:image" content="https://pavlopro7.github.io/selfcareai-privacy/assets/social-preview.jpg">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta property="og:image:alt" content="Selfcare Scan: AI skin insights and your personal routine">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://pavlopro7.github.io/selfcareai-privacy/app.html">
   <link rel="stylesheet" href="styles.css">
-  <title>Selfcare Scan: Skin Tracker</title>
+  <title>Selfcare Scan</title>
 </head>
 <body>
   <div class="site-shell">
@@ -28,9 +38,9 @@
     <main>
       <section class="hero">
         <div>
-          <div class="eyebrow">Cosmetic skin tracking</div>
-          <h1>See change. Build a routine that fits.</h1>
-          <p class="lead">Turn consistent photo check-ins into cosmetic skin reports, compare progress with your baseline, and get routines plus an AI coach tailored to your profile.</p>
+          <div class="eyebrow">Ingredient scanner and skin tracker</div>
+          <h1>Your skin, <span class="accent">understood</span> by AI.</h1>
+          <p class="lead">Scan a product’s barcode and see in seconds whether it suits your skin, then keep your skin care routine and your skin’s progress in the same app.</p>
           <div class="button-row">
             <a class="button" href="support.html">Get support</a>
             <a class="button secondary" href="./#delete-data">How your data is handled</a>
@@ -55,29 +65,39 @@
       <section class="section" aria-labelledby="features-title">
         <div class="section-heading">
           <div class="eyebrow">What you can do</div>
-          <h2 id="features-title">A clearer view of your routine</h2>
-          <p>Use the same simple check-in flow over time so cosmetic changes are easier to understand.</p>
+          <h2 id="features-title">Products, routine and progress in one app</h2>
+          <p>Check a product before you use it, follow a routine based on your skin profile, and see how your skin changes over time.</p>
         </div>
         <div class="feature-grid">
           <article class="feature-card">
             <span class="feature-index">01</span>
+            <h3>Scan a product’s barcode</h3>
+            <p>Products already in our database get an instant quick check for your skin profile: good fit, worth a check, or not for you. It flags things like fragrance, drying alcohol, pore-clogging oils for acne-prone skin, retinoids during pregnancy and the allergies you saved in your profile.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">02</span>
+            <h3>Check a new product with AI</h3>
+            <p>Product not in the database yet? Photograph its ingredient list (INCI): the AI reads it and judges it for your skin, with a score and an explanation of each ingredient.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">03</span>
             <h3>Create cosmetic skin reports</h3>
             <p>Capture or choose a face photo to estimate redness, blemishes, uneven tone, texture, and shine.</p>
           </article>
           <article class="feature-card">
-            <span class="feature-index">02</span>
+            <span class="feature-index">04</span>
             <h3>Compare progress</h3>
             <p>Use your baseline and later check-ins to see how cosmetic signals change over time.</p>
           </article>
           <article class="feature-card">
-            <span class="feature-index">03</span>
+            <span class="feature-index">05</span>
             <h3>Build morning and evening routines</h3>
             <p>Get routine guidance shaped by your skin profile, concerns, and current cosmetic signals.</p>
           </article>
           <article class="feature-card">
-            <span class="feature-index">04</span>
+            <span class="feature-index">06</span>
             <h3>Ask the AI coach</h3>
-            <p>Ask follow-up questions and get general skincare guidance informed by your current profile.</p>
+            <p>Ask follow-up questions and get general skincare guidance informed by your current profile. Included with Selfcare Scan Pro.</p>
           </article>
         </div>
       </section>
@@ -94,18 +114,37 @@
               <li>Lighting, camera quality, cosmetics, and other conditions can affect results.</li>
               <li>Full-size scan photos are processed for analysis but are not kept in scan history.</li>
               <li>A small thumbnail of the latest scan may be stored privately for your report preview.</li>
+              <li>Ingredient data comes partly from <a href="https://openbeautyfacts.org" rel="external">Open Beauty Facts</a> and from products added by the Selfcare Scan community. When you scan a product, its brand, name, barcode, category and ingredient list are added to that shared database; your photos, skin profile, score and account details are never shared.</li>
             </ul>
             <p><a href="./">Read the full Privacy Policy</a></p>
           </div>
         </div>
       </section>
 
-      <section class="section" aria-labelledby="pro-title">
+      <section class="section" aria-labelledby="plans-title">
         <div class="section-heading">
-          <div class="eyebrow">Selfcare Scan Pro</div>
-          <h2 id="pro-title">Monthly or yearly access</h2>
-          <p>Available plans, localized prices, renewal terms, and any introductory trial are shown in the app before purchase. Eligible new subscribers may receive a three-day trial with the yearly plan.</p>
+          <div class="eyebrow">Free and Pro</div>
+          <h2 id="plans-title">Start free</h2>
         </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Free</h3>
+            <ul>
+              <li>Quick checks of products in our database are free and unlimited.</li>
+              <li>Your first AI face scan is free; unlock each later free-account scan by choosing to watch a rewarded ad.</li>
+              <li>Try 3 AI product analyses for free.</li>
+            </ul>
+          </article>
+          <article class="feature-card plan-pro">
+            <h3>Selfcare Scan Pro</h3>
+            <ul>
+              <li>Full access to AI product analyses and AI face scans.</li>
+              <li>Full AI Coach access.</li>
+              <li>An ad-free experience.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="plan-note">Monthly or yearly access. Available plans, localized prices, renewal terms, and any introductory trial are shown in the app before purchase. Eligible new subscribers may receive a three-day trial with the yearly plan. Monthly usage limits apply to AI features and reset automatically each billing period.</p>
       </section>
     </main>
 

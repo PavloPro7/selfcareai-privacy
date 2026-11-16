@@ -4,7 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Privacy Policy for the Selfcare Scan mobile app.">
-  <meta name="theme-color" content="#06271c">
+  <meta name="theme-color" content="#ffe3ef">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Inter-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="canonical" href="https://pavlopro7.github.io/selfcareai-privacy/">
   <link rel="stylesheet" href="styles.css">
   <title>Privacy Policy | Selfcare Scan</title>
@@ -24,43 +29,60 @@
     <header>
       <div class="eyebrow">Selfcare Scan · Legal</div>
       <h1>Privacy Policy</h1>
-      <p class="summary">Selfcare Scan does not sell personal data or run advertising. Full-size scan photos are used for analysis but are not kept in scan history.</p>
-      <p class="meta"><strong>Effective:</strong> 7 September 2026</p>
+      <p class="summary">Selfcare Scan does not sell personal data. Free users may choose to watch rewarded ads for additional scans. Full-size scan photos are used for analysis but are not kept in scan history.</p>
+      <p class="meta"><strong>Effective:</strong> 6 November 2026</p>
     </header>
 
     <section class="notice">
       <h2>Important health notice</h2>
-      <p>Selfcare Scan is a cosmetic wellness and tracking tool for adults. It is not a medical device and does not diagnose, prevent, or treat health conditions.</p>
+      <p>Selfcare Scan is a cosmetic wellness and tracking tool. It is not a medical device and does not diagnose, prevent, or treat health conditions.</p>
+    </section>
+
+    <section>
+      <h2>Who this policy covers</h2>
+      <p>This policy explains how Selfcare Scan handles information when you create an account, scan your skin, review progress, use the AI coach, or manage a subscription. The service is intended only for people aged 16 or older.</p>
     </section>
 
     <section>
       <h2>Information we process</h2>
       <ul>
-        <li><strong>Account data:</strong> email address, authentication identifier, and account timestamps. Supabase handles authentication credentials; Selfcare Scan does not store your plain-text password.</li>
-        <li><strong>Skin profile data:</strong> skin type, concerns, allergy information, pregnancy or planning status, and onboarding status.</li>
-        <li><strong>Scan data:</strong> capture time and source, cosmetic measurements for redness, blemishes, uneven tone, texture, and shine, analysis confidence, and notes.</li>
-        <li><strong>Images:</strong> the face photo submitted for analysis and one small thumbnail of the latest scan.</li>
-        <li><strong>Coach data:</strong> messages, recent conversation context, skin profile details, and current skin signals needed to answer.</li>
-        <li><strong>Subscription data:</strong> app user identifier, entitlement status, and purchase history processed by RevenueCat and the applicable app store. We do not receive full payment-card details.</li>
-        <li><strong>Technical data:</strong> service providers may process IP address, device, request, security, and diagnostic information needed to operate and protect their services.</li>
+        <li><strong>Account data:</strong> email address, authentication identifier, and account timestamps. Supabase handles authentication credentials; the app does not store your plain-text password.</li>
+        <li><strong>Skin profile data:</strong> skin type, selected concerns, allergy information, pregnancy or planning status, and onboarding status, plus anything you choose to add: where you live (city and country) and optional answers about preferred textures and fragrance, time outdoors, makeup, price range, water intake, sleep and stress.</li>
+        <li><strong>Scan data:</strong> capture time and source, cosmetic measurements for redness, blemishes, uneven tone, texture, and shine, plus analysis confidence and any note you add.</li>
+        <li><strong>Images:</strong> the face photo you choose or capture and one small thumbnail of your most recent scan.</li>
+        <li><strong>Product scans:</strong> photos of cosmetic products you take or choose, barcodes you scan, the brand, product name and ingredient list read from them or found for them, how well each product suits your skin profile, a small thumbnail of each product, and whether you put it on your shelf or wish list.</li>
+        <li><strong>Coach data:</strong> your messages and the coach’s replies, including any routine it suggests, plus the skin profile, latest scan measurements, current routine, and recent routine check-ins needed to answer.</li>
+        <li><strong>Routine data:</strong> your current skincare routine and its earlier versions, and the routine steps you mark as done each day.</li>
+        <li><strong>Subscription data:</strong> an app user identifier, entitlement status, and purchase history processed by RevenueCat and the applicable app store. Selfcare Scan does not receive your full payment-card data.</li>
+        <li><strong>Technical data:</strong> providers may process IP address, device, request, security, and diagnostic information needed to operate and protect their services.</li>
+        <li><strong>Usage data:</strong> successful and in-progress AI face scan, product scan and AI Coach requests are counted to apply free and Pro feature allowances. These usage records remain when scan history is reset.</li>
+        <li><strong>Advertising data:</strong> Google Mobile Ads may process device and advertising identifiers, IP address, ad interactions, diagnostics, and consent choices when rewarded ads are prepared or shown.</li>
       </ul>
     </section>
 
     <section>
-      <h2>Photos and AI processing</h2>
-      <p>A full-size scan photo is transmitted through an authenticated Supabase Edge Function to Google Gemini to generate cosmetic measurements. The app deletes its temporary full-size capture after processing and does not save full-size photos in scan history.</p>
-      <p>For the latest report preview, the app creates a small JPEG thumbnail up to 160 pixels wide. It is stored in private Supabase Storage and replaces the previous thumbnail. Historical scan rows contain measurements, not images.</p>
-      <p>Google may retain or otherwise process API inputs and outputs for security, abuse prevention, and other purposes described in the Gemini API terms applicable to the service plan and region. Do not submit a photo you do not have permission to use.</p>
+      <h2>How photos and AI processing work</h2>
+      <p>A full-size scan photo is sent through an authenticated Supabase Edge Function to Google Gemini to generate cosmetic measurements. The app deletes its temporary full-size capture after processing and does not save full-size photos in scan history.</p>
+      <p>For the latest report preview, the app creates a small JPEG thumbnail up to 160 pixels wide. It is stored in private Supabase Storage and replaces the previous thumbnail. Historical scan records contain measurements, not photos.</p>
+      <p>A product photo, or the ingredient list of a product found by its barcode, is sent the same way to Google Gemini, together with your skin type, concerns, allergy information and pregnancy or planning status, to read its ingredients and judge how they suit your skin. The app keeps a small JPEG thumbnail of each photographed product, up to 240 pixels wide, in private Supabase Storage while your account remains active.</p>
+      <p>Google may retain or otherwise process API inputs and outputs for security, abuse prevention, and other purposes described in the Gemini API terms that apply to the service plan and region. Do not submit a photo you do not have permission to use.</p>
     </section>
 
     <section>
-      <h2>How we use information</h2>
+      <h2>Shared product database</h2>
+      <p>When you scan a cosmetic product, its brand, product name, barcode, category and ingredient list are added to a product database shared by everyone who uses Selfcare Scan, so the next person who scans it gets a faster and more complete result. Your photos, skin profile, score and account details are never shared. Our servers note which account first added an entry, to prevent abuse; other users cannot see it, and the note is removed when that account is deleted.</p>
+      <p>Scanned barcodes are also looked up in Open Beauty Facts (<a href="https://openbeautyfacts.org" rel="external">openbeautyfacts.org</a>), a free, open database of cosmetics. Only the barcode number is sent, from our servers, never anything about you. Product data from Open Beauty Facts is available under the Open Database License, and its product photos under Creative Commons BY-SA.</p>
+    </section>
+
+    <section>
+      <h2>Why we use information</h2>
       <ul>
         <li>Create and secure your account.</li>
         <li>Produce cosmetic skin reports and track changes over time.</li>
         <li>Personalize routines, product guidance, and AI coach responses.</li>
-        <li>Sync your profile and measurements across signed-in devices.</li>
+        <li>Sync your profile and measurements across your signed-in devices.</li>
         <li>Provide, verify, and restore subscription access.</li>
+        <li>Offer an optional rewarded ad that unlocks an additional scan for a free account, measure ad delivery, and prevent ad abuse.</li>
         <li>Prevent abuse, troubleshoot failures, and protect the service.</li>
       </ul>
     </section>
@@ -69,42 +91,52 @@
       <h2>Service providers</h2>
       <p>We disclose only the information needed to providers that operate the service on our behalf:</p>
       <ul>
-        <li><a href="https://supabase.com/privacy" rel="external">Supabase</a> for authentication, database, private storage, and Edge Functions.</li>
-        <li><a href="https://ai.google.dev/gemini-api/terms" rel="external">Google Gemini</a> for scan analysis and AI coach responses.</li>
-        <li><a href="https://www.revenuecat.com/privacy" rel="external">RevenueCat</a> for subscription entitlement and purchase-history processing.</li>
-        <li>Google Play or the Apple App Store for purchase and subscription billing.</li>
+        <li><a href="https://supabase.com/privacy" rel="external">Supabase</a> for authentication, database, private file storage, and Edge Functions.</li>
+        <li><a href="https://ai.google.dev/gemini-api/terms" rel="external">Google Gemini</a> for image analysis and coach responses.</li>
+        <li><a href="https://world.openbeautyfacts.org/privacy" rel="external">Open Beauty Facts</a> for barcode lookups (barcode numbers only).</li>
+        <li><a href="https://www.revenuecat.com/privacy" rel="external">RevenueCat</a> for subscription entitlements and purchase history.</li>
+        <li><a href="https://policies.google.com/technologies/partner-sites" rel="external">Google AdMob</a> for consent and rewarded advertising.</li>
+        <li>Google Play or the Apple App Store for billing.</li>
       </ul>
-      <p>We do not sell personal information and do not use it for targeted advertising.</p>
+      <p>Their own terms and privacy notices also apply to their processing.</p>
+      <p>We do not sell personal information. AdMob may serve personalized or non-personalized ads according to your consent choices, device settings, location, and applicable law.</p>
     </section>
 
     <section>
       <h2>Storage and retention</h2>
       <p>Skin profile data and measurement history are kept in Supabase while your account remains active or until you reset that data. A local device cache may be used for continuity and migration. The latest thumbnail remains until it is replaced, you reset skin data, or the associated data is deleted.</p>
-      <p>Coach conversation history is not stored in the Selfcare Scan database in the current version. Recent messages are held while the coach screen is open and sent as context with a new question. Providers may retain operational records according to their terms and legal obligations.</p>
+      <p>Coach conversations, routines, and daily routine check-ins are kept in Supabase while your account remains active, so they are still there when you reopen the app. A copy of the coach conversation is also kept on your device. You can delete the whole coach conversation at any time with <strong>Clear chat</strong> on the AI Coach screen. Service providers may retain operational records according to their terms and legal obligations.</p>
+      <p>AI usage counters are retained with your account so the one-time free scan and monthly Pro allowances cannot be reset by deleting scan history. They are deleted when the account is deleted.</p>
     </section>
 
     <section id="delete-data">
       <h2>Delete skin data and keep your account</h2>
-      <p>In Selfcare Scan, open <strong>Account</strong>, select <strong>Reset skin data</strong>, and confirm. This deletes your skin profile, scan measurements, latest thumbnail, and related device cache while keeping your sign-in account.</p>
-      <p>Deletion starts immediately when you confirm. Selfcare Scan does not retain a copy of the deleted skin data. Your subscription and purchase records are not affected.</p>
+      <p>In Selfcare Scan, open <strong>Account</strong>, select <strong>Reset skin data</strong>, and confirm. This removes your saved scan measurements, latest thumbnail, and skin profile from Selfcare Scan cloud storage and the device cache. It does not delete your sign-in account or cancel an app-store subscription.</p>
+      <p>Deletion starts immediately when you confirm. Selfcare Scan does not retain a copy of the deleted skin data. Your subscription and purchase records are not affected. AI usage records remain when scan history is reset; they are deleted when the account is deleted.</p>
     </section>
 
     <section id="delete-account">
       <h2>Delete your account and associated data</h2>
-      <p>Sign in to Selfcare Scan, open <strong>Account</strong>, select <strong>Delete account</strong>, type <strong>DELETE</strong>, and confirm. This permanently deletes your sign-in account, skin profile, scan measurements, latest thumbnail, and related device cache. This cannot be undone.</p>
+      <p>Sign in to Selfcare Scan, open <strong>Account</strong>, select <strong>Delete account</strong>, type <strong>DELETE</strong>, and confirm. This permanently deletes your sign-in account, skin profile, scan measurements, latest thumbnail, routines, routine check-ins, coach conversations, and AI usage records, plus the local account cache. This cannot be undone.</p>
+      <p>See <a href="delete-account.html">Delete your account</a> for the steps and the full list of what is deleted and what is kept.</p>
       <p>If you cannot use the app, email <a href="mailto:03ppcv@gmail.com?subject=Delete%20my%20Selfcare%20Scan%20account">03ppcv@gmail.com</a> from the email address used for the account. Never send your password. Identity verification may be required. Email requests are processed within 30 days.</p>
       <p>Selfcare Scan does not retain a copy of deleted account or skin data. Google Play, the Apple App Store, RevenueCat, and payment providers may retain transaction records when required for billing, fraud prevention, or legal compliance. Deleting your account does not cancel an active subscription.</p>
     </section>
 
     <section>
-      <h2>Security, transfers, and your rights</h2>
-      <p>We use authenticated access, encrypted network connections, private storage, and per-account database rules. No storage or transmission method is completely secure. Providers may process data in countries other than your own, subject to their safeguards and applicable law.</p>
-      <p>Your privacy rights vary by location and may include access, correction, deletion, portability, restriction, or objection. You may also complain to the privacy regulator that applies where you live.</p>
+      <h2>Ad privacy choices and your rights</h2>
+      <p>When required in your region, Account settings includes <strong>Ad privacy choices</strong> so you can review or change advertising consent. You can also use advertising controls provided by your device platform.</p>
+      <p>For access, correction, export, objection, restriction, or complete account-deletion requests, email <a href="mailto:03ppcv@gmail.com">03ppcv@gmail.com</a>. Include the email address used for your account, but never send your password. Identity verification may be required before a request is completed. Deleting an account does not cancel an active app-store subscription. Applicable legal rights vary by location. You may also complain to the privacy regulator that applies where you live.</p>
+    </section>
+
+    <section>
+      <h2>Security and international processing</h2>
+      <p>We use authenticated access, encrypted network connections, private storage, and per-account database rules. No method of storage or transmission is completely secure. Providers may process data in countries other than your own, subject to their safeguards and applicable law.</p>
     </section>
 
     <section>
       <h2>Changes and contact</h2>
-      <p>We may update this policy as the app or providers change. The effective date will be revised when material updates are published. For privacy questions, email <a href="mailto:03ppcv@gmail.com">03ppcv@gmail.com</a>.</p>
+      <p>We may update this policy as the app or its providers change. The effective date above will be revised when material updates are published. For privacy questions, email <a href="mailto:03ppcv@gmail.com">03ppcv@gmail.com</a>.</p>
     </section>
 
     <footer class="site-footer">

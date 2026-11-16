@@ -10,7 +10,11 @@ source repository remains private.
 - `support.html` — Support page
 - `index.html` — Privacy Policy
 - `terms-of-use.html` — Terms of Use
-- `styles.css` — Shared responsive styling
+- `delete-account.html` — Account deletion page
+- `styles.css` — Shared responsive styling, in the app's brand (colours from
+  the app's `app_colors.dart`, Inter typeface, logo mark)
+- `assets/` — Logo mark, favicons, social preview image, and the Inter font
+  files (SIL Open Font License, see `assets/fonts/OFL.txt`)
 
 ## App Store Connect links
 
@@ -27,7 +31,8 @@ belong to the same GitHub Pages site.
 
 - **Privacy policy:** `https://pavlopro7.github.io/selfcareai-privacy/`
 - **Delete data URL:** `https://pavlopro7.github.io/selfcareai-privacy/#delete-data`
-- **Delete account URL:** `https://pavlopro7.github.io/selfcareai-privacy/#delete-account`
+- **Delete account page:** `https://pavlopro7.github.io/selfcareai-privacy/delete-account.html`
+- **Delete account section (older link):** `https://pavlopro7.github.io/selfcareai-privacy/#delete-account`
 - **Terms of Use:** `https://pavlopro7.github.io/selfcareai-privacy/terms-of-use.html`
 
 ## GitHub Pages deployment
