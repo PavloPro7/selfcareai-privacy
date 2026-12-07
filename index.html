@@ -30,7 +30,7 @@
       <div class="eyebrow">Selfcare Scan · Legal</div>
       <h1>Privacy Policy</h1>
       <p class="summary">Selfcare Scan does not sell personal data. Free users may choose to watch rewarded ads for additional scans. Full-size scan photos are used for analysis but are not kept in scan history.</p>
-      <p class="meta"><strong>Effective:</strong> 6 November 2026</p>
+      <p class="meta"><strong>Effective:</strong> 7 December 2026</p>
     </header>
 
     <section class="notice">
@@ -49,7 +49,7 @@
         <li><strong>Account data:</strong> email address, authentication identifier, and account timestamps. Supabase handles authentication credentials; the app does not store your plain-text password.</li>
         <li><strong>Skin profile data:</strong> skin type, selected concerns, allergy information, pregnancy or planning status, and onboarding status, plus anything you choose to add: where you live (city and country) and optional answers about preferred textures and fragrance, time outdoors, makeup, price range, water intake, sleep and stress.</li>
         <li><strong>Scan data:</strong> capture time and source, cosmetic measurements for redness, blemishes, uneven tone, texture, and shine, plus analysis confidence and any note you add.</li>
-        <li><strong>Images:</strong> the face photo you choose or capture and one small thumbnail of your most recent scan.</li>
+        <li><strong>Images:</strong> the face photo you choose or capture and one small thumbnail of your most recent scan. See <a href="#face-data">Face data</a>.</li>
         <li><strong>Product scans:</strong> photos of cosmetic products you take or choose, barcodes you scan, the brand, product name and ingredient list read from them or found for them, how well each product suits your skin profile, a small thumbnail of each product, and whether you put it on your shelf or wish list.</li>
         <li><strong>Coach data:</strong> your messages and the coach’s replies, including any routine it suggests, plus the skin profile, latest scan measurements, current routine, and recent routine check-ins needed to answer.</li>
         <li><strong>Routine data:</strong> your current skincare routine and its earlier versions, and the routine steps you mark as done each day.</li>
@@ -60,12 +60,38 @@
       </ul>
     </section>
 
+    <section id="face-data">
+      <h2>Face data</h2>
+      <p>Selfcare Scan uses face data only to give you a cosmetic skin report. Face data is never used to identify or recognize you, to verify your identity, for advertising or marketing, or to train AI models, and it is never sold.</p>
+      <h3>What face data we collect</h3>
+      <ul>
+        <li><strong>Face photo:</strong> the selfie you take with the in-app camera, or choose from your photos, for a skin scan.</li>
+        <li><strong>Live camera guidance (on your device only):</strong> while the scan camera is open, face detection built into the app (Google ML Kit, running on your device) checks that one face is in the oval, its size and position, the head angle, whether your eyes are open, and the light. These values are used only in that moment to show tips and to take the photo automatically. They never leave your device and are never stored.</li>
+        <li><strong>Thumbnail:</strong> one small JPEG thumbnail, up to 160 pixels wide, of your most recent scan, shown with your latest report.</li>
+        <li><strong>Skin measurements:</strong> scores for redness, blemishes, uneven tone, texture and shine, and a confidence value, worked out from the photo. These are numbers, not images.</li>
+      </ul>
+      <p>We do not create or store face geometry, face templates, facial landmarks, biometric identifiers, or any data that could recognize a face. The app does not use ARKit face tracking or depth data from the TrueDepth camera.</p>
+      <h3>How face data is used</h3>
+      <p>The face photo is sent once, over an encrypted connection, through our authenticated server function (a Supabase Edge Function) to Google Gemini, which returns the skin measurements. Our server passes the photo on and does not save it. The app deletes its temporary full-size copy after the analysis. The thumbnail and the measurements are used to show your report and your progress over time, and the measurements (never the photo) help personalize your routine and AI coach answers.</p>
+      <h3>Sharing</h3>
+      <p>Face photos are shared with one service provider only: Google, through the paid Gemini API, solely to produce your skin measurements. Under Google’s terms for the paid Gemini API, Google does not use the photos or the results to improve its products, and keeps them for up to 55 days only to detect abuse and for legally required disclosures. Face photos and thumbnails are never shared with advertisers, data brokers, other users or any other third party. The live camera guidance data is not shared with anyone; Google ML Kit only sends Google technical performance and usage metrics (such as device type and app version), never images or face data.</p>
+      <h3>Where face data is stored and for how long</h3>
+      <ul>
+        <li><strong>Full-size face photo:</strong> not stored on our servers. The app’s temporary copy is deleted after the analysis. Google may keep it for up to 55 days, as described above.</li>
+        <li><strong>Thumbnail:</strong> stored in private Supabase Storage in the European Union (Ireland), in a folder only your account can access. There is only ever one; each new scan replaces it. A copy may also be kept in the app’s private storage on your device. It is kept until it is replaced, you reset your skin data, or you delete your account.</li>
+        <li><strong>Skin measurements:</strong> stored in Supabase in the European Union (Ireland) while your account is active, until you reset your skin data or delete your account.</li>
+        <li><strong>Live camera guidance data:</strong> not stored.</li>
+      </ul>
+      <h3>Deleting face data</h3>
+      <p>In the app, <strong>Account → Reset skin data</strong> deletes your thumbnail and measurements at once, and <strong>Account → Delete account</strong> deletes them together with your account. See <a href="#delete-data">Delete skin data and keep your account</a> and <a href="#delete-account">Delete your account and associated data</a>.</p>
+    </section>
+
     <section>
       <h2>How photos and AI processing work</h2>
       <p>A full-size scan photo is sent through an authenticated Supabase Edge Function to Google Gemini to generate cosmetic measurements. The app deletes its temporary full-size capture after processing and does not save full-size photos in scan history.</p>
       <p>For the latest report preview, the app creates a small JPEG thumbnail up to 160 pixels wide. It is stored in private Supabase Storage and replaces the previous thumbnail. Historical scan records contain measurements, not photos.</p>
       <p>A product photo, or the ingredient list of a product found by its barcode, is sent the same way to Google Gemini, together with your skin type, concerns, allergy information and pregnancy or planning status, to read its ingredients and judge how they suit your skin. The app keeps a small JPEG thumbnail of each photographed product, up to 240 pixels wide, in private Supabase Storage while your account remains active.</p>
-      <p>Google may retain or otherwise process API inputs and outputs for security, abuse prevention, and other purposes described in the Gemini API terms that apply to the service plan and region. Do not submit a photo you do not have permission to use.</p>
+      <p>Selfcare Scan uses the paid Gemini API. Under its terms, Google does not use your photos, prompts or results to improve its products, and logs them for up to 55 days only to detect abuse and for legally required disclosures. Do not submit a photo you do not have permission to use.</p>
     </section>
 
     <section>
@@ -92,7 +118,8 @@
       <p>We disclose only the information needed to providers that operate the service on our behalf:</p>
       <ul>
         <li><a href="https://supabase.com/privacy" rel="external">Supabase</a> for authentication, database, private file storage, and Edge Functions.</li>
-        <li><a href="https://ai.google.dev/gemini-api/terms" rel="external">Google Gemini</a> for image analysis and coach responses.</li>
+        <li><a href="https://ai.google.dev/gemini-api/terms" rel="external">Google Gemini</a> (paid API) for image analysis and coach responses.</li>
+        <li><a href="https://developers.google.com/ml-kit/terms" rel="external">Google ML Kit</a>, running on your device, for live face detection while the scan camera is open and for barcode reading. No images or face data are sent to Google.</li>
         <li><a href="https://world.openbeautyfacts.org/privacy" rel="external">Open Beauty Facts</a> for barcode lookups (barcode numbers only).</li>
         <li><a href="https://www.revenuecat.com/privacy" rel="external">RevenueCat</a> for subscription entitlements and purchase history.</li>
         <li><a href="https://policies.google.com/technologies/partner-sites" rel="external">Google AdMob</a> for consent and rewarded advertising.</li>

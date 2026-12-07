@@ -577,6 +577,11 @@ button:focus-visible {
   letter-spacing: -0.015em;
 }
 
+.legal-shell h3 {
+  margin: 20px 0 6px;
+  font-size: 1.02rem;
+}
+
 .legal-shell p:last-child,
 .legal-shell ul:last-child {
   margin-bottom: 0;
